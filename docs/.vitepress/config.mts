@@ -1,6 +1,6 @@
 import { defineConfig } from 'vitepress'
 
-const GITHUB_URL = 'https://github.com/gpnu-lab'
+const GITHUB_URL = 'https://github.com/gpnulab'
 
 export default defineConfig({
   lang: 'zh-CN',

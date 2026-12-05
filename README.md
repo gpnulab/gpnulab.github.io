@@ -2,7 +2,7 @@
 
 GPNULab 官方网站 V1.0，基于 VitePress 构建，部署在 GitHub Pages。
 
-站点地址：<https://gpnu-lab.github.io>
+站点地址：<https://gpnulab.github.io>
 
 ## 本地开发
 

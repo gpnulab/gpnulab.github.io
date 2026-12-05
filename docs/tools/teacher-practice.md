@@ -8,7 +8,7 @@ head:
       content: noindex
   - - link
     - rel: canonical
-      href: https://gpnu-lab.github.io/tools/maker-classroom.html
+      href: https://gpnulab.github.io/tools/maker-classroom.html
 ---
 
 <script setup>

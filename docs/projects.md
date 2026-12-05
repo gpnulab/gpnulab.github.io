@@ -84,21 +84,21 @@ aside: false
 下方可查看 GPNULab 的 GitHub 主页、本站源码和问题反馈入口。五类工具的独立源码仓库与在线体验入口尚未在本站公布。
 
 <div class="gp-link-grid">
-  <a class="gp-link-card no-icon" href="https://github.com/gpnu-lab" target="_blank" rel="noreferrer">
+  <a class="gp-link-card no-icon" href="https://github.com/gpnulab" target="_blank" rel="noreferrer">
     <strong>GPNULab 的 GitHub 主页</strong>
-    <span>github.com/gpnu-lab</span>
+    <span>github.com/gpnulab</span>
   </a>
-  <a class="gp-link-card no-icon" href="https://github.com/gpnu-lab/gpnu-lab.github.io" target="_blank" rel="noreferrer">
+  <a class="gp-link-card no-icon" href="https://github.com/gpnulab/gpnulab.github.io" target="_blank" rel="noreferrer">
     <strong>网站与文档仓库</strong>
     <span>本站源码与内容维护</span>
   </a>
-  <a class="gp-link-card no-icon" href="https://github.com/gpnu-lab/gpnu-lab.github.io/issues" target="_blank" rel="noreferrer">
+  <a class="gp-link-card no-icon" href="https://github.com/gpnulab/gpnulab.github.io/issues" target="_blank" rel="noreferrer">
     <strong>问题反馈与建议</strong>
     <span>通过 GitHub Issues 提交</span>
   </a>
-  <a class="gp-link-card no-icon" href="https://gpnu-lab.github.io" target="_blank" rel="noreferrer">
+  <a class="gp-link-card no-icon" href="https://gpnulab.github.io" target="_blank" rel="noreferrer">
     <strong>在线站点</strong>
-    <span>gpnu-lab.github.io</span>
+    <span>gpnulab.github.io</span>
   </a>
 </div>
 
