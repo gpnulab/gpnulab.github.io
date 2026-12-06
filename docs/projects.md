@@ -6,7 +6,7 @@ aside: false
 
 # 开放科研工具 {#开源项目}
 
-<p class="gp-page-lead">本页介绍 GPNULab 的六类开放科研工具。可按任务选择工具，了解开发进展；已整理的教学材料可在<a href="/resources.html">成果与资源</a>中阅读。</p>
+<p class="gp-page-lead">本页介绍 GPNULab 的六类开放科研工具。 </p>
 
 <p class="gp-status-legend"><span class="status status-dev">开发中</span><span class="status status-plan">规划中</span><span>状态标签指软件进度。课程截图和读图案例可直接浏览。</span></p>
 
