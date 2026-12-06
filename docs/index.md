@@ -1,15 +1,15 @@
 ---
 layout: home
-title: GPNULab｜广师大开源工具箱
+title: GPNULab（广师大科研工具箱）
 titleTemplate: false
-description: GPNULab 广师大开源工具箱：面向教师、科研人员、师范生与青少年，介绍 AI 科研、科创教学、3D 造物、虚拟电路和虚拟机器人五类工具及其建设进展。
+description: 围绕职业教育与中小学科技教育，介绍 GPNULab 的开放研究计划、六类开放科研工具、课程案例与合作方向。
 hero:
   name: GPNULab
-  text: 广师大开源工具箱
+  text: 广师大科研工具箱
   tagline: >-
-    开源共享 · 智创未来<br>
-    <span class="gp-hero-en">Open Source Tools for AI &amp; Maker Education</span>
-    <span class="gp-hero-desc">让开源技术走进课堂，让创新教育人人可及。</span>
+    让开放技术连接研究与教育创新<br>
+    <span class="gp-hero-en">Research Toolkit</span>
+    <span class="gp-hero-desc">围绕职业教育与中小学科技教育，与专家、教师一起研究问题、AI训练、找到答案。</span>
 ---
 
 <script setup>
@@ -20,8 +20,8 @@ import ImageMarquee from './.vitepress/theme/components/ImageMarquee.vue'
 
 <section id="projects" class="gp-section gp-section--tint">
   <div class="gp-section-head">
-    <p class="gp-eyebrow">开源项目</p>
-    <h2>五大开源工具</h2>
+    <p class="gp-eyebrow">广师大科研工具箱</p>
+    <h2>六大开放科研工具</h2>
     <p class="gp-section-lead">选择一个项目，查看它的开发进展、教学用途和相关资源。</p>
   </div>
   <div class="gp-project-list">
@@ -55,39 +55,45 @@ import ImageMarquee from './.vitepress/theme/components/ImageMarquee.vue'
       <span class="status status-plan">规划中</span>
       <span class="gp-project-arrow">→</span>
     </a>
+    <a class="gp-project-row" href="/projects.html#interactive-3d-textbook">
+      <span class="gp-project-name">互动式3D电子教材</span>
+      <span class="gp-project-desc">工程结构 · 空间认知 · 理化实验</span>
+      <span class="status status-plan">规划中</span>
+      <span class="gp-project-arrow">→</span>
+    </a>
   </div>
   <div class="gp-section-foot">
-    <a class="gp-text-link" href="/projects.html">查看全部开源项目 →</a>
+    <a class="gp-text-link" href="/projects.html">查看开放科研工具总览 →</a>
   </div>
 </section>
 
 <section class="gp-section gp-section--deep">
   <div class="gp-section-head">
-    <p class="gp-eyebrow">开源理念</p>
-    <h2>开源 · 开放 · 共创</h2>
-    <p class="gp-section-lead">以开源方式连接教师、师范生、开发者与产业伙伴，共同编写、试用和改进教学资源。</p>
+    <p class="gp-eyebrow">开放研究计划</p>
+    <h2>我们研究哪些问题</h2>
+    <p class="gp-section-lead">从岗位要求与课程设置的对应关系，到学生如何解释实验结果，沿着两项研究计划寻找案例与材料。</p>
   </div>
   <div class="gp-principle-grid">
     <div class="gp-principle-card">
-      <h3>开源共享</h3>
-      <p>开放代码与工具，降低教学准备与科研辅助的门槛，让成果可复用、可改进。</p>
+      <h3>职业教育研究</h3>
+      <p>专业课程如何回应岗位要求？<a href="/research.html#vocational">查看院校专业建设研究计划</a>。</p>
     </div>
     <div class="gp-principle-card">
-      <h3>社区共创</h3>
-      <p>教师与开发者共同参与课程、案例与工具建设，在真实教学场景中持续迭代。</p>
+      <h3>中小学科技教育研究</h3>
+      <p>怎样从实验现象读懂程序？<a href="/research.html#school">查看科技教育研究计划</a>。</p>
     </div>
     <div class="gp-principle-card">
-      <h3>生态合作</h3>
-      <p>连接教育与产业，围绕开源硬件、课程资源与虚拟实验开展长期合作。</p>
+      <h3>课堂案例与资源</h3>
+      <p>从舵机接线到机械臂搬运，<a href="/resources.html">按教学任务查找材料</a>。</p>
     </div>
   </div>
 </section>
 
 <section class="gp-section">
   <div class="gp-section-head">
-    <p class="gp-eyebrow">合作方向</p>
-    <h2>合作伙伴</h2>
-    <p class="gp-section-lead">欢迎以下类型的机构参与课程设计、课堂试用和工具开发。</p>
+    <p class="gp-eyebrow">服务与共创</p>
+    <h2>合作方向</h2>
+    <p class="gp-section-lead">了解<a href="/services.html">专业服务方向</a>，或通过<a href="/contribute.html">参与共创</a>提出课程、研究和开发建议。</p>
   </div>
   <div class="gp-partner-grid">
     <div class="gp-partner"><strong>高校与科研机构</strong><span>联合研究<br />学术合作</span></div>

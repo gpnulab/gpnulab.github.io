@@ -225,7 +225,7 @@ body .VPHome .VPHero.VPHero {
 }
 
 .VPHome .VPHero .heading::before {
-  content: 'OPEN SOURCE EDUCATION LAB';
+  content: 'OPEN SOURCE RESEARCH TOOLS';
   margin-bottom: 12px;
   padding: 5px 14px;
   border: 1px solid color-mix(in srgb, var(--vp-c-brand-1) 28%, transparent);
@@ -694,7 +694,7 @@ body .VPDoc .content {
   scroll-margin-top: calc(var(--vp-nav-height) + 24px);
 }
 
-.gp-proj-card:last-child {
+.gp-proj-card:last-child:nth-child(odd) {
   grid-column: 1 / -1;
 }
 
@@ -815,8 +815,12 @@ body .VPDoc .content {
     font-size: 26px;
   }
 
-  .gp-shot-grid {
+  .gp-shot-grid:not(.gp-shot-grid--paired) {
     grid-template-columns: 1fr;
+  }
+
+  .gp-shot-grid--paired {
+    gap: 8px;
   }
 
   .gp-shot--wide {
@@ -866,7 +870,7 @@ body .VPDoc .content {
     grid-template-columns: 1fr;
   }
 
-  .gp-proj-card:last-child {
+  .gp-proj-card:last-child:nth-child(odd) {
     grid-column: auto;
   }
 

@@ -50,7 +50,6 @@ function stepImage(direction: number) {
     <div class="gp-section-head">
       <p class="gp-eyebrow">探索 · 实践 · 创造</p>
       <h2 id="gallery-title">让创意，在实验中发生</h2>
-      <p class="gp-section-lead">浏览 3D 造物、虚拟电路、机器人实训与科创课堂的教学画面。</p>
     </div>
     <div class="gp-gallery-toolbar">
       <span id="gallery-hint">{{ images.length }} 张教学与实验图片 · 点击放大，使用左右方向键切换</span>
