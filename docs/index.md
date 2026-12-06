@@ -2,7 +2,7 @@
 layout: home
 title: GPNULab（广师大科研工具箱）
 titleTemplate: false
-description: 围绕职业教育与中小学科技教育，介绍 GPNULab 的开放研究计划、六类开放科研工具、课程案例与合作方向。
+description: 围绕职业教育与中小学科技教育，介绍 GPNULab 的开放研究、六类科研工具、课程案例与合作方向。
 hero:
   name: GPNULab
   text: 广师大科研工具箱
@@ -21,7 +21,7 @@ import ImageMarquee from './.vitepress/theme/components/ImageMarquee.vue'
 <section id="projects" class="gp-section gp-section--tint">
   <div class="gp-section-head">
     <p class="gp-eyebrow">广师大科研工具箱</p>
-    <h2>六大开放科研工具</h2>
+    <h2>六大科研工具</h2>
     <p class="gp-section-lead">选择一个项目，查看它的开发进展、教学用途和相关资源。</p>
   </div>
   <div class="gp-project-list">
@@ -63,13 +63,13 @@ import ImageMarquee from './.vitepress/theme/components/ImageMarquee.vue'
     </a>
   </div>
   <div class="gp-section-foot">
-    <a class="gp-text-link" href="/projects.html">查看开放科研工具总览 →</a>
+    <a class="gp-text-link" href="/projects.html">查看科研工具总览 →</a>
   </div>
 </section>
 
 <section class="gp-section gp-section--deep">
   <div class="gp-section-head">
-    <p class="gp-eyebrow">开放研究计划</p>
+    <p class="gp-eyebrow">开放研究</p>
     <h2>我们研究哪些问题</h2>
     <p class="gp-section-lead">从岗位要求与课程设置的对应关系，到学生如何解释实验结果，沿着两项研究计划寻找案例与材料。</p>
   </div>

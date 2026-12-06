@@ -8,7 +8,7 @@ export default defineConfig({
   srcExclude: ['2026-12-05-站点文档与程序结构分析.md'],
   title: 'GPNULab（广师大科研工具箱）',
   description:
-    '围绕职业教育与中小学科技教育，介绍 GPNULab 的开放研究计划、六类开放科研工具、课程案例与合作方向。',
+    '围绕职业教育与中小学科技教育，介绍 GPNULab 的开放研究、六类科研工具、课程案例与合作方向。',
   appearance: 'dark',
   lastUpdated: true,
   head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
@@ -17,11 +17,11 @@ export default defineConfig({
     siteTitle: 'GPNULab',
     nav: [
       { text: '首页', link: '/' },
-      { text: '开放研究计划', link: '/research.html' },
+      { text: '开放研究', link: '/research.html' },
       {
-        text: '开放科研工具', activeMatch: '^/(projects|tools/)',
+        text: '科研工具', activeMatch: '^/(projects|tools/)',
         items: [
-          { text: '开放科研工具总览', link: '/projects.html' },
+          { text: '科研工具总览', link: '/projects.html' },
           { text: 'AI科研工具箱', link: '/tools/ai-research.html' },
           { text: '科创教学工具箱', link: '/tools/maker-classroom.html' },
           { text: '互动式3D电子教材', link: '/tools/interactive-3d-textbook.html' },
@@ -72,7 +72,7 @@ export default defineConfig({
     sidebarMenuLabel: '目录',
     externalLinkIcon: true,
     footer: {
-      message: `开源共享 · 智创未来 · <a href="/projects.html">开放科研工具</a> · <a href="/about.html">关于我们</a>`,
+      message: `开源共享 · 智创未来 · <a href="/projects.html">科研工具</a> · <a href="/about.html">关于我们</a>`,
       copyright:
         '© 2026 GPNULab（广师大科研工具箱）<br>各项目的使用与转载条件以其许可说明为准。',
     },
