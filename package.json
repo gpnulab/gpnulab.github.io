@@ -2,7 +2,7 @@
   "name": "gpnulab-knowledge-base",
   "version": "1.0.0",
   "private": true,
-  "description": "GPNULab 广师大开源工具箱官方网站（VitePress）",
+  "description": "GPNULab（广师大科研工具箱）官方网站（VitePress）",
   "type": "module",
   "scripts": {
     "docs:dev": "vitepress dev docs --host 0.0.0.0",

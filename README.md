@@ -1,4 +1,4 @@
-# GPNULab｜广师大开源工具箱
+# GPNULab（广师大科研工具箱）
 
 GPNULab 官方网站 V1.0，基于 VitePress 构建，部署在 GitHub Pages。
 
@@ -32,8 +32,13 @@ docs/
 │   ├── config.mts      # 站点配置、导航与页脚
 │   └── theme/          # 默认主题入口与布局样式（默认深色，支持明/暗色切换）
 ├── public/             # Logo、图标等静态资源
-├── tools/              # 五类工具介绍页与旧入口兼容页
-├── projects.md         # 开源项目目录与集中链接区
+├── tools/              # 六类工具介绍页与旧入口兼容页
+├── projects.md         # 开放科研工具总览与集中链接区
+├── research.md         # 两项开放研究计划
+├── resources.md        # 成果与资源目录
+├── cases/              # 按学段与教学问题整理的案例
+├── services.md         # 专业服务方向
+├── contribute.md       # 共创方式与公开反馈渠道
 ├── about.md            # 关于我们
 └── index.md            # 首页
 ```
